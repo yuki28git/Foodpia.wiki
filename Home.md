@@ -6,7 +6,7 @@
 2. Scene開発
 3. 実装
 
-# 仕様
+## 仕様
 
 
 ## Unity Wiki
