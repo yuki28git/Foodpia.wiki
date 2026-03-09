@@ -11,6 +11,14 @@
 * フォント：MSゴシック 標準
 * [[コンセプト]]
 
+## 開発するうえでの命名規則
+
+* シーン：○○Scene（例:LobbyScene, GachaScene, CollectionScene）
+* スクリプト：○○Script, ○○Manager, ○○Controller
+* ボタン：○○Button
+* 画像：○○Image
+* パネル：○○Panel
+* テキスト：○○Text
 
 ## Unity Wiki
 
