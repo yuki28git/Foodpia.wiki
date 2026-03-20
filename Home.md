@@ -35,6 +35,10 @@ Max Value : 1
 Value     : 0.5
 </pre>
 * [[物体同士がぶつかったときの処理]]
+* ランダム
+<pre>
+Random.Range(int min, int max)は、min以上max未満（maxは含まない）の整数を返します。
+</pre>
 
 メモ用
 * [[吉野]]
