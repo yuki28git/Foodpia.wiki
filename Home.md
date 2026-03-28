@@ -40,6 +40,14 @@ Value     : 0.5
 Random.Range(int min, int max)は、min以上max未満（maxは含まない）の整数を返します。
 </pre>
 
+* 移動前のシーンの状態を保持したまま別シーンの表示するためのコード
+<pre>
+using UnityEngine.SceneManagement;
+
+// 既存シーンを残したまま新しいシーンを読み込む
+SceneManager.LoadScene("SceneName", LoadSceneMode.Additive);
+</pre>
+
 メモ用
 * [[吉野]]
 * [[茂木]]
